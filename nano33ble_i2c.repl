@@ -1,0 +1,5 @@
+using "platforms/boards/arduino_nano_33_ble.repl"
+
+si7021: Sensors.SI70xx @ twi0 0x40
+    model: Model.SI7021
+

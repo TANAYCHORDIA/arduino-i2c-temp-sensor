@@ -1,0 +1,19 @@
+mach create "nano33ble"
+machine LoadPlatformDescription @nano33ble_i2c.repl
+sysbus LoadELF @build/temp_sensor.ino.elf
+
+showAnalyzer sysbus.uart0
+
+twi0.si7021 Temperature 25
+
+echo ""
+echo "=========================================="
+echo "ICARUS-OBC I2C Temperature Sensor Ready"
+echo "=========================================="
+echo "Commands:"
+echo "  start                          - Begin simulation"
+echo "  twi0.si7021 Temperature 30     - Change temp to 30°C"
+echo "  twi0.si7021 Humidity 65        - Change humidity"
+echo "  pause                          - Pause simulation"
+echo ""
+

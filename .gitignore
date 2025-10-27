@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+*.elf
+*.hex
+*.bin
+
+# Arduino artifacts
+*.eep
+*.fuse
+*.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*~
+*.swp
+*.swo
